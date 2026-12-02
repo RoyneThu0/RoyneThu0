@@ -42,6 +42,15 @@
 
 ### 📈 GitHub Stats
 
+<!-- STATS:START -->
+<p align="center">
+  <a href="https://github.com/RoyneThu0/RoyneThu0/actions/workflows/stats.yml"><img src="https://img.shields.io/badge/Commits-2%2C311-36BCF7?style=for-the-badge&logo=git&logoColor=white" alt="Commits: 2,311"/></a>
+  <a href="https://github.com/RoyneThu0/RoyneThu0/actions/workflows/stats.yml"><img src="https://img.shields.io/badge/Pull%20Requests-487-238636?style=for-the-badge&logo=github&logoColor=white" alt="Pull Requests: 487"/></a>
+  <a href="https://github.com/RoyneThu0/RoyneThu0/actions/workflows/stats.yml"><img src="https://img.shields.io/badge/PRs%20Merged-465-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="PRs Merged: 465"/></a>
+</p>
+<p align="center"><sub>Counted by the GitHub API across public, private &amp; org repos · updated 2 Dec 2026 · <a href="https://github.com/RoyneThu0/RoyneThu0/actions/workflows/stats.yml">see the run logs</a></sub></p>
+<!-- STATS:END -->
+
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=RoyneThu0&theme=tokyonight&hide_border=true" />
 </p>
