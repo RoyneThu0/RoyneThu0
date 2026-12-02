@@ -82,7 +82,7 @@ def render(counts: dict, today: datetime.date) -> str:
         f"{START}\n"
         f'<p align="center">\n{badges}\n</p>\n'
         f'<p align="center"><sub>Counted by the GitHub API across public, private &amp; org repos'
-        f' · updated {date} · <a href="{RUNS_URL}">see the run logs</a></sub></p>\n'
+        f" · updated {date}</sub></p>\n"
         f"{END}"
     )
 
